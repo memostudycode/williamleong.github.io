@@ -1,10 +1,10 @@
 # William Leong: Personal Website
 
-[![Deploy site](https://github.com/pizzafeastbuddies/williamleong.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/pizzafeastbuddies/williamleong.github.io/actions/workflows/deploy.yml)
+[![Deploy site](https://github.com/memostudycode/williamleong.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/memostudycode/williamleong.github.io/actions/workflows/deploy.yml)
 
 This is the source of my personal academic website.
 
-**Live site:** [pizzafeastbuddies.github.io/williamleong.github.io](https://pizzafeastbuddies.github.io/williamleong.github.io/)
+**Live site:** [memostudycode.github.io/williamleong.github.io](https://memostudycode.github.io/williamleong.github.io/)
 
 For my projects, CV, certificates, blog and contact details, please visit the website.
 
