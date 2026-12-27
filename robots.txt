@@ -33,4 +33,4 @@ Disallow: /
 User-agent: Amazonbot
 Disallow: /
 
-Sitemap: https://pizzafeastbuddies.github.io/williamleong.github.io/sitemap.xml
+Sitemap: https://memostudycode.github.io/williamleong.github.io/sitemap.xml
