@@ -4,7 +4,7 @@ title: BetterLeaks contribution
 description: Prefilter shim proposed for the BetterLeaks secret scanner
 img: assets/img/linkedin/betterleaks-pr-427.jpg
 importance: 4
-category: work
+category: memostudycode
 related_publications: false
 ---
 

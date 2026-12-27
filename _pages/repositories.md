@@ -2,46 +2,32 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Code from Eureka Lab, my personal projects and hackathon teams.
+description: I use three GitHub accounts. Here’s what I contributed through each one, including work in team and upstream repositories.
 nav: true
 nav_order: 4
 ---
 
-{% if site.data.repositories.github_users %}
-
-## GitHub users
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
+<nav aria-label="Jump to GitHub account" class="d-flex flex-wrap">
+  {% for account in site.data.repositories.accounts %}
+    <a class="mr-3 mb-2" href="#{{ account.username }}">@{{ account.username }}</a>
   {% endfor %}
-</div>
+</nav>
 
----
-
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
-
-  <h4>{{ user }}</h4>
-  {% endif %}
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
-  </div>
-
----
-
+{% for account in site.data.repositories.accounts %}
+<section class="mt-4" aria-labelledby="{{ account.username }}">
+  <h2 id="{{ account.username }}" style="scroll-margin-top: 6rem">
+    <a href="https://github.com/{{ account.username }}">@{{ account.username }}</a>
+  </h2>
+  <p>{{ account.focus }}</p>
+  {% for item in account.contributions %}
+    {% assign repo_url = item.repo | prepend: 'https://github.com/' %}
+    <article class="border-top py-3">
+      <h3 class="h5 text-break"><a href="{{ repo_url }}">{{ item.repo }}</a></h3>
+      <p class="mb-1">{{ item.text | escape }}</p>
+      {% for link in item.links %}
+        <a href="{{ repo_url }}/{{ link[1] }}">{{ link[0] | escape }}</a>{% unless forloop.last %} · {% endunless %}
+      {% endfor %}
+    </article>
+  {% endfor %}
+</section>
 {% endfor %}
-{% endif %}
-{% endif %}
-
-{% if site.data.repositories.github_repos %}
-
-## GitHub Repositories
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
-</div>
-{% endif %}

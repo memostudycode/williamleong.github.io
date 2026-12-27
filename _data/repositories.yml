@@ -1,13 +1,71 @@
-github_users:
-  - memostudycode
-  - pizzafeastbuddies
-
-repo_description_lines_max: 2
-
-github_repos:
-  - EurekaLabHQ/Eureka_TrainKit
-  - pizzafeastbuddies/AccelGuard-AI_Hardware_Compatibility_Engine-
-  - memostudycode/KeyShield
-  - pizzafeastbuddies/tritobol-token_optimizer-
-  - pizzafeastbuddies/WebScout
-  - memostudycode/williamleong.github.io
+accounts:
+  - username: memostudycode
+    focus: Personal projects and open-source contributions
+    contributions:
+      - repo: memostudycode/Weave
+        text: I added graph search, tag filters and relationship highlighting so I can follow connections between notes stored locally as JSON.
+        links:
+          Graph update: commit/a89015cb15b558d792864d0f4f52e45a56c81289
+      - repo: memostudycode/KeyShield
+        text: I extended the local pre-commit hook with a read-only GitHub API client and connected it to a pull request scanner in GitHub Actions.
+        links:
+          API client: pull/12
+          Actions integration: pull/13
+      - repo: EurekaLabHQ/Eureka_TrainKit
+        text: I added an explicit trust check for local checkpoints and restricted each experiment to its own artifact directory.
+        links:
+          Checkpoint handling: pull/13
+          Artifact storage: pull/14
+      - repo: AryanPatelx/free-model-aggregator
+        text: Two fixes I submitted were merged upstream. One keeps cloud models out of the local Ollama picker. The other accepts mixed-case prefixes in inline image data URLs.
+        links:
+          Model picker: pull/72
+          Image handling: pull/76
+      - repo: betterleaks/betterleaks
+        text: I proposed a workaround for a missed Terraform secret. The pull request contains the proposed change and discussion.
+        links:
+          Proposal: pull/439
+      - repo: memostudycode/AMD-ROCm-Certified-Associate-Hands_ons-Reports
+        text: I published my hands-on lab reports from the AMD ROCm Certified Associate program.
+  - username: millionleon
+    focus: Eureka Lab and contributor support
+    contributions:
+      - repo: EurekaLabHQ/Eureka_Lab_Portfolio
+        text: I wrote issue forms and a pull request template to help contributors describe a change. I also added an accessibility statement and a guide to getting support.
+        links:
+          Issue forms: pull/1
+          PR template: pull/2
+          Accessibility: pull/3
+          Support: pull/5
+      - repo: EurekaLabHQ/Eureka_TrainKit
+        text: I merged the artifact storage changes and an update to the release notes that separates current CI results from earlier audit findings.
+        links:
+          Storage changes: pull/14
+          CI evidence: pull/15
+      - repo: memostudycode/KeyShield
+        text: I opened a test pull request from my fork using synthetic examples to check how the scanner handled an outside contribution.
+        links:
+          Fork test: pull/11
+  - username: pizzafeastbuddies
+    focus: Hackathon teams and training tools
+    contributions:
+      - repo: pizzafeastbuddies/AccelGuard-AI_Hardware_Compatibility_Engine-
+        text: I led Team StackBridge and built the Python engine foundation. I added the PyTorch compatibility information that the engine uses to flag potential hardware conflicts.
+        links:
+          Python engine: pull/1
+          PyTorch compatibility: pull/2
+      - repo: pizzafeastbuddies/tritobol-token_optimizer-
+        text: I led the Kiroween team, prepared the CLI for release and added local detection of names, email addresses and phone numbers.
+        links:
+          CLI: pull/7
+          Personal data detection: pull/14
+      - repo: memostudycode/WebScout
+        text: I added a fallback search path and a time budget for retrieval, then connected the React interface to the answer engine.
+        links:
+          Retrieval: pull/5
+          Web interface: pull/10
+      - repo: EurekaLabHQ/Eureka_TrainKit
+        text: With Mistral Vibe, I built a CLI and a FastAPI and React dashboard that share the same training service.
+        links:
+          Command line: commit/aeffdb9a8f897626b7fedc2b88b9139e6127d5b5
+          Dashboard: commit/deeae75529dcfbd68c9ed359f70f57497a1dc069

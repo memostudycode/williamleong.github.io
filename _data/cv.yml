@@ -57,7 +57,12 @@ cv:
         summary: Experimental framework for configuring, training and evaluating models through a command line or web dashboard.
         start_date: 2026-12
         highlights:
-          - Started the project at Eureka Lab to make training workflows easier for individual developers to follow.
+          - Built the CLI and dashboard with Mistral Vibe. Added checkpoint trust checks and isolated each experiment's files.
+
+      - name: Weave
+        url: https://github.com/memostudycode/Weave
+        summary: Built a local knowledge graph for personal notes with JSON storage, graph search, tag filters and relationship highlighting.
+        start_date: 2026-12
 
       - name: AccelGuard
         url: https://github.com/pizzafeastbuddies/AccelGuard-AI_Hardware_Compatibility_Engine-
@@ -65,7 +70,7 @@ cv:
         start_date: 2026-12
         end_date: 2026-12
         highlights:
-          - Led Team StackBridge in building the prototype during the AGENT STACK 48 hackathon.
+          - Led Team StackBridge at AGENT STACK 48. Built the Python engine foundation and added PyTorch compatibility rules.
 
       - name: KeyShield
         url: https://github.com/memostudycode/KeyShield
@@ -88,10 +93,10 @@ cv:
           - "Finds emails, phone numbers and personal names locally and replaces them with tags. Credential-shaped values can be masked."
           - "Includes a small reproducible benchmark on three synthetic examples. No performance claims are made."
           - "Team project for the Kiroween 2026 hackathon. I led the team."
-          - "My individual contributions: to be added."
+          - Prepared the CLI for release and added local detection of personal data.
 
       - name: WebScout
-        url: https://github.com/pizzafeastbuddies/WebScout
+        url: https://github.com/memostudycode/WebScout
         summary: Answers a question from web pages and shows its evidence. Each answer is copied word for word from a real page, and the system abstains when no page holds a good answer.
         start_date: 2026-11
         end_date: 2026-12
@@ -99,7 +104,11 @@ cv:
           - "Seven-step pipeline: understand, discover, fetch, extract, select, verify, format. Written in TypeScript with a React web interface and Vitest tests."
           - "Retrieves pages and verifies each answer against the page text with no AI model by default. An optional model step, through an OpenAI-compatible server such as vLLM on an AMD ROCm GPU, can pick the answer from numbered passages. It is not used by the default pipeline."
           - "Built for the AMD AI League hackathon."
-          - "My individual contributions: to be added."
+          - Added fallback search, limited retrieval time and connected the React interface to the answer engine.
+
+      - name: Free Model Aggregator (open source)
+        url: https://github.com/AryanPatelx/free-model-aggregator
+        summary: Two merged fixes keep cloud models out of the local Ollama picker and accept mixed-case prefixes in inline image data URLs.
 
       - name: Meridian
         summary: Explores the relationship between decentralized AI infrastructure and machine learning.
@@ -198,6 +207,7 @@ cv:
         icon: fa-solid fa-certificate
 
     Leadership and Service:
+      - bullet: "Eureka Lab: added issue forms, a pull request template, an accessibility statement and a contributor support guide."
       - bullet: "Team leader, Kiroween Hackathon 2026: led the Tritobol team (Nov to Dec 2026)."
       - bullet: "Member of the AI+X Innovation Society and core member of its competition team, Zhengzhou University of Light Industry. Dates to be added."
 

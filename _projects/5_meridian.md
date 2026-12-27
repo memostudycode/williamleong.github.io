@@ -4,7 +4,7 @@ title: Meridian
 description: Decentralized AI infrastructure and machine learning (in development)
 img:
 importance: 5
-category: fun
+category: other
 related_publications: false
 ---
 
