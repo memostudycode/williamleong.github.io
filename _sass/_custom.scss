@@ -4,6 +4,20 @@
  * Dark mode: neon (deep night, cyan and magenta glow)
  ******************************************************************************/
 
+/* Keep the expanded navigation on one line with the experience link. */
+@media (min-width: 576px) and (max-width: 959px) {
+  .navbar.navbar-expand-sm {
+    > .container { flex-wrap: wrap; padding-inline: 1rem; }
+    .navbar-toggler-main { display: block; margin-left: auto; }
+    .navbar-collapse-main {
+      flex-basis: 100%;
+      text-align: left;
+      &:not(.show) { max-height: 0; overflow: hidden; visibility: hidden; }
+    }
+    .navbar-menu-list { flex-direction: column; align-items: flex-start; margin-left: 0; }
+  }
+}
+
 /* ---------- Light: serene ---------- */
 :root {
   --global-bg-color: #f6f8f5;

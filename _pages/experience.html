@@ -1,0 +1,72 @@
+---
+layout: page
+permalink: /experience/
+title: experience
+description: My work, open-source communities and GitHub highlights.
+nav: true
+nav_order: 2
+---
+
+{% assign logos = '/assets/img/logos/' | relative_url %}
+<div class="experience">
+  <section class="experience-period" aria-labelledby="dec-2026">
+    <h2 id="dec-2026" class="experience-date"><time datetime="2026-12">Dec 2026</time> <span>– Present</span></h2>
+    <div class="experience-track">
+      <h3>Work</h3>
+      <article class="experience-lead">
+        <img src="{{ logos }}eurekalab.png" alt="" width="76" height="76">
+        <div>
+          <span class="experience-meta">Self-employed · On-site</span>
+          <h4>Founder &amp; CEO</h4>
+          <a href="https://github.com/EurekaLabHQ">Eureka Lab ↗</a>
+          <p>I started Eureka Lab to build tools that make software development and machine learning more accessible. Our first training framework lets developers run experiments from the command line or a web dashboard.</p>
+          {% assign trainkit = site.projects | where: 'title', 'Eureka TrainKit' | first %}
+          <a href="{{ trainkit.url | relative_url }}">Explore Eureka TrainKit →</a>
+        </div>
+      </article>
+      <article class="experience-item">
+        <i class="fa-brands fa-medium" aria-hidden="true"></i>
+        <div>
+          <span class="experience-meta">Freelance · Remote</span>
+          <h4>Technical writer</h4>
+          <p>On Medium, I write as <strong>@wasupwilliam</strong> about what I learn while studying AI and building software.</p>
+          <a href="{{ '/blog/' | relative_url }}">Read my blog →</a>
+        </div>
+      </article>
+      <h3>Organizations &amp; programs</h3>
+      <div class="experience-orgs">
+        <a href="https://mlcommons.org/">
+          <img src="{{ logos }}mlcommons.png" alt="" width="48" height="48">
+          <h4>MLCommons ↗</h4>
+          <span>Member &amp; contributor · Remote</span>
+          <p>I signed the Individual Contributor License Agreement to participate in open-source AI projects.</p>
+        </a>
+        <a href="https://github.com/fossasia">
+          <img src="{{ logos }}fossasia.png" alt="" width="48" height="48">
+          <h4>FOSSASIA ↗</h4>
+          <span>Organization member · Remote</span>
+          <p>I joined the FOSSASIA GitHub organization through my @memostudycode account.</p>
+        </a>
+      </div>
+      <article class="experience-item">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>
+        <div>
+          <span class="experience-meta">GitHub highlight · Remote</span>
+          <h4>GitHub Developer Program Member</h4>
+          <p>I joined with <a href="https://github.com/memostudycode/KeyShield">KeyShield</a>, a tool that checks staged changes for exposed credentials before a commit.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <aside class="experience-badges" aria-label="GitHub achievements">
+    <div>
+      <h3>GitHub achievements</h3>
+      <a href="https://github.com/memostudycode">@memostudycode ↗</a>
+    </div>
+    <div class="experience-medals">
+      <a href="https://github.com/memostudycode?achievement=pull-shark&amp;tab=achievements"><img src="{{ logos }}pull-shark.png" width="72" height="72" alt="">Pull Shark ×2</a>
+      <a href="https://github.com/memostudycode?achievement=quickdraw&amp;tab=achievements"><img src="{{ logos }}quickdraw.png" width="72" height="72" alt="">Quickdraw</a>
+      <a href="https://github.com/memostudycode?achievement=yolo&amp;tab=achievements"><img src="{{ logos }}yolo.png" width="72" height="72" alt="">YOLO</a>
+    </div>
+  </aside>
+</div>

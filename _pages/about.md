@@ -96,7 +96,7 @@ Hi, I'm **William Leong**. I study Computer Science with a focus on embedded sys
 </div>
 <p class="project-filter-status" aria-live="polite" aria-atomic="true"></p>
 
-See [all projects]({{ '/projects/' | relative_url }}), [GitHub contributions by account]({{ '/repositories/' | relative_url }}) and my [CV]({{ '/cv/' | relative_url }}).
+See [my experience and organizations]({{ '/experience/' | relative_url }}), [all projects]({{ '/projects/' | relative_url }}), [GitHub contributions by account]({{ '/repositories/' | relative_url }}) and my [CV]({{ '/cv/' | relative_url }}).
 
 **Looking ahead.** I hope to pursue graduate study in machine learning. If you're experimenting with training tools or GPU computing, I'd love to hear what you're building.
 </div>

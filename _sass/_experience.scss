@@ -1,0 +1,141 @@
+.experience {
+  --ink: #256753;
+  --wash: #e4f1ea;
+  --accent: #996123;
+  html[data-theme="dark"] & {
+    --ink: #78e9fa;
+    --wash: #102835;
+    --accent: #ffc373;
+  }
+  a { color: var(--ink); font-weight: 500; }
+  a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+  h3 { font-size: 1.35rem; font-weight: 600; margin: 0 0 1rem; }
+  h4 { font-size: 1.17rem; font-weight: 600; margin: .3rem 0; }
+  p { margin: .55rem 0; line-height: 1.6; }
+  img { display: block; border-radius: 22%; }
+}
+
+.experience-period {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  margin: 2.25rem 0;
+  .experience-date {
+    align-self: start;
+    position: sticky;
+    top: 6rem;
+    color: var(--ink);
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.55;
+    margin: 0;
+    span { display: block; font-size: .9rem; font-weight: 400; }
+  }
+}
+
+.experience-track {
+  border-left: 2px solid var(--global-divider-color);
+  padding-left: 2rem;
+  h3 {
+    position: relative;
+    &::before {
+      content: '';
+      position: absolute;
+      left: calc(-2rem - 1px);
+      top: .6em;
+      transform: translate(-50%, -50%);
+      width: .85rem;
+      height: .85rem;
+      background: var(--ink);
+      border-radius: 50%;
+      box-shadow: 0 0 0 5px var(--wash), var(--site-glow);
+    }
+  }
+}
+
+.experience-lead, .experience-item {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  > i { flex: none; font-size: 2rem; color: var(--ink); width: 3rem; text-align: center; }
+  &:last-child { margin-bottom: 0; }
+}
+
+.experience-lead {
+  background: radial-gradient(ellipse at top left, var(--wash), transparent 85%), var(--global-card-bg-color);
+  border: 1px solid var(--site-card-border);
+  box-shadow: var(--site-card-shadow);
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  img { flex: none; box-shadow: 0 5px 18px #ba7d3033; }
+  h4 { font-size: 1.6rem; letter-spacing: -.025em; }
+  .experience-meta { color: var(--accent); }
+}
+
+.experience-meta {
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.experience-orgs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+  > a {
+    background: var(--global-card-bg-color);
+    padding: 1.25rem;
+    border-radius: 1rem;
+    border: 1px solid var(--site-card-border);
+    box-shadow: var(--site-card-shadow);
+    &:hover { text-decoration: none; box-shadow: var(--site-card-shadow-hover); }
+  }
+  img { margin-bottom: 1rem; }
+  span { font-size: .9rem; }
+  p { color: var(--global-text-color); font-weight: 400; margin-bottom: 0; }
+}
+
+.experience-badges, .experience-medals {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.experience-badges {
+  flex-wrap: wrap;
+  background: linear-gradient(110deg, var(--wash), var(--global-card-bg-color));
+  border-radius: 1rem;
+  padding: 1.5rem;
+  h3 { margin-bottom: .25rem; }
+}
+.experience-medals {
+  text-align: center;
+  font-size: .85rem;
+  img { margin: 0 auto .35rem; max-width: 100%; height: auto; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .experience-orgs > a, .experience-medals img { transition: transform .2s ease, box-shadow .2s ease; }
+  .experience-orgs > a:is(:hover, :focus-visible) { transform: translateY(-4px); }
+  .experience-medals a:is(:hover, :focus-visible) img { transform: translateY(-5px) rotate(-7deg) scale(1.1); }
+}
+
+@media (max-width: 700px) {
+  .experience-period {
+    display: block;
+    .experience-date { position: static; margin-bottom: 1rem; span { display: inline; } }
+  }
+  .experience-track {
+    padding-left: 1rem;
+    margin-left: .4rem;
+    h3::before { left: calc(-1rem - 1px); }
+  }
+  .experience-lead, .experience-item { flex-direction: column; gap: .7rem; }
+  .experience-lead { padding: 1rem; img { width: 56px; height: 56px; } }
+  .experience-orgs { grid-template-columns: 1fr; }
+  .experience-badges { padding: 1rem; }
+  .experience-medals { gap: .5rem; width: 100%; font-size: .76rem; }
+}
