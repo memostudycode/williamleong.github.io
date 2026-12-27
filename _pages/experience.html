@@ -58,15 +58,29 @@ nav_order: 2
       </article>
     </div>
   </section>
-  <aside class="experience-badges" aria-label="GitHub achievements">
+  <article class="experience-item">
+    <img src="{{ logos }}openroot.png" alt="" width="48" height="48">
     <div>
-      <h3>GitHub achievements</h3>
-      <a href="https://github.com/memostudycode">@memostudycode ↗</a>
+      <span class="experience-meta">GitHub organization member</span>
+      <h3><a href="https://github.com/OpenRootdev">OpenRoot ↗</a></h3>
+      <p>I'm a member of OpenRoot, a nonprofit community of open-source developers, through @memostudycode.</p>
     </div>
-    <div class="experience-medals">
-      <a href="https://github.com/memostudycode?achievement=pull-shark&amp;tab=achievements"><img src="{{ logos }}pull-shark.png" width="72" height="72" alt="">Pull Shark ×2</a>
-      <a href="https://github.com/memostudycode?achievement=quickdraw&amp;tab=achievements"><img src="{{ logos }}quickdraw.png" width="72" height="72" alt="">Quickdraw</a>
-      <a href="https://github.com/memostudycode?achievement=yolo&amp;tab=achievements"><img src="{{ logos }}yolo.png" width="72" height="72" alt="">YOLO</a>
-    </div>
+  </article>
+  <aside class="experience-badges" aria-labelledby="github-achievements">
+    <h3 id="github-achievements">GitHub achievements</h3>
+    {% for account in site.data.github_achievements %}
+      {% assign profile = account.username | prepend: 'https://github.com/' %}
+      <section class="experience-account">
+        <h4><a href="{{ profile }}?tab=achievements">@{{ account.username }} ↗</a></h4>
+        <div class="experience-medals">
+          {% for badge in account.badges %}
+            <a href="{{ profile }}?achievement={{ badge.slug }}&amp;tab=achievements">
+              <img src="{{ logos }}{{ badge.image | default: badge.slug }}.png" width="72" height="72" alt="">
+              {{ badge.name }}
+            </a>
+          {% endfor %}
+        </div>
+      </section>
+    {% endfor %}
   </aside>
 </div>

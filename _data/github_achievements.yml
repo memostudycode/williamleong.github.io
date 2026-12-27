@@ -1,0 +1,14 @@
+- username: memostudycode
+  badges:
+    - { slug: pull-shark, name: Pull Shark ×2 }
+    - { slug: quickdraw, name: Quickdraw }
+    - { slug: yolo, name: YOLO }
+- username: millionleon
+  badges:
+    - { slug: pull-shark, image: pull-shark-default, name: Pull Shark }
+- username: pizzafeastbuddies
+  badges:
+    - { slug: pair-extraordinaire, name: Pair Extraordinaire ×2 }
+    - { slug: pull-shark, name: Pull Shark ×2 }
+    - { slug: quickdraw, name: Quickdraw }
+    - { slug: yolo, name: YOLO }

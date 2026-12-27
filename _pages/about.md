@@ -45,6 +45,8 @@ latest_posts:
 
 Hi, I'm **William Leong**. I study Computer Science with a focus on embedded systems. I'm also the founder and CEO of [Eureka Lab](https://github.com/EurekaLabHQ/Eureka_Lab_Portfolio), where we build tools for developers.
 
+[Explore my experience and organizations →]({{ '/experience/' | relative_url }})
+
 **What I'm working on.** While reading Sebastian Raschka's _Build a Large Language Model (From Scratch)_, I wanted to see how the steps fit together in a working training tool. That led me to Eureka TrainKit. I'm also exploring how hardware choices affect machine learning workloads, from GPU acceleration to decentralized computing.
 
 **Writing and community.** I share technical notes on my [blog]({{ '/blog/' | relative_url }}) and [LinkedIn](https://www.linkedin.com/in/william-leong-2b2aa0444/recent-activity/all/). I joined the GitHub Developer Program with KeyShield and signed the MLCommons Individual Contributor License Agreement.
@@ -96,7 +98,7 @@ Hi, I'm **William Leong**. I study Computer Science with a focus on embedded sys
 </div>
 <p class="project-filter-status" aria-live="polite" aria-atomic="true"></p>
 
-See [my experience and organizations]({{ '/experience/' | relative_url }}), [all projects]({{ '/projects/' | relative_url }}), [GitHub contributions by account]({{ '/repositories/' | relative_url }}) and my [CV]({{ '/cv/' | relative_url }}).
+See [all projects]({{ '/projects/' | relative_url }}), [GitHub contributions by account]({{ '/repositories/' | relative_url }}) and my [CV]({{ '/cv/' | relative_url }}).
 
 **Looking ahead.** I hope to pursue graduate study in machine learning. If you're experimenting with training tools or GPU computing, I'd love to hear what you're building.
 </div>
