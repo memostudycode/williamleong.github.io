@@ -4,7 +4,7 @@ title: KeyShield
 description: Git pre-commit hook that blocks leaked API keys and secrets
 img:
 importance: 1
-category: work
+category: memostudycode
 related_publications: false
 ---
 
@@ -17,5 +17,7 @@ related_publications: false
 **Approach and status.** Built with Python, Git hooks and shell scripting for the AMD Developer Hackathon ACT III (October 2026).
 
 **KeyShield 2.0.** If you stage a file and then edit it again, Git commits the staged version. KeyShield now checks that exact version. I also improved handling of non-ASCII filenames and added integration tests for Git workflows.
+
+**Pull request checks.** I added a [read-only GitHub client](https://github.com/memostudycode/KeyShield/pull/12) and [connected it to GitHub Actions](https://github.com/memostudycode/KeyShield/pull/13). I used my @millionleon fork to [test the workflow](https://github.com/memostudycode/KeyShield/pull/11).
 
 I joined the GitHub Developer Program with [KeyShield](https://github.com/memostudycode/KeyShield).

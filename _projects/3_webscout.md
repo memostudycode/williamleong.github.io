@@ -4,7 +4,7 @@ title: WebScout
 description: Answers questions from web pages and shows its evidence
 img:
 importance: 3
-category: work
+category: pizzafeastbuddies
 related_publications: false
 ---
 
@@ -14,6 +14,6 @@ related_publications: false
 
 **Where a model fits.** By default the engine retrieves pages and verifies each answer against the page text. It needs no AI model, API key or paid service. An optional model step is included: it asks an OpenAI-compatible server, such as vLLM on an AMD ROCm GPU, to copy one exact value from numbered passages and cite the passage. If that step fails or finds nothing, the pipeline falls back to the verified answer. The default pipeline does not use it.
 
-**Status.** Built for the AMD AI League hackathon (November to December 2026), with Docker and nginx deployment files. My individual contributions: to be added.
+**My part.** During AMD AI League, I [added a fallback search path and a retrieval time budget](https://github.com/memostudycode/WebScout/pull/5). I also [connected the web interface to the engine](https://github.com/memostudycode/WebScout/pull/10). I submitted these changes as @pizzafeastbuddies.
 
-Code: [pizzafeastbuddies/WebScout](https://github.com/pizzafeastbuddies/WebScout)
+Code: [memostudycode/WebScout](https://github.com/memostudycode/WebScout)

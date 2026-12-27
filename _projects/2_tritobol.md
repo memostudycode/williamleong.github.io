@@ -4,7 +4,7 @@ title: Tritobol
 description: Local-first token optimizer for LLM prompts, built at the Kiroween hackathon
 img: assets/img/linkedin/tritobol-readme.jpg
 importance: 2
-category: fun
+category: pizzafeastbuddies
 related_publications: false
 ---
 
@@ -14,7 +14,7 @@ related_publications: false
 
 **Evidence.** The repository includes a small reproducible benchmark on three synthetic examples. It checks token counts and whether listed phrases survive. It is not a representative test set, and I make no performance claims.
 
-**Status and my part.** A team project for the Kiroween 2026 hackathon. I led the team and planned the project on paper. My individual contributions: to be added.
+**My part.** I led the team at Kiroween 2026 and sketched the first plan on paper. I [prepared the CLI for release](https://github.com/pizzafeastbuddies/tritobol-token_optimizer-/pull/7) and [added local detection of personal data](https://github.com/pizzafeastbuddies/tritobol-token_optimizer-/pull/14) so users can mask details before sharing a prompt.
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
