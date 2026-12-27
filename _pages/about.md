@@ -43,13 +43,15 @@ latest_posts:
     </svg>
   </div>
 
-Hi, I'm **William Leong**, a first-year Computer Science undergraduate (Embedded Systems) at Zhengzhou University of Light Industry. I started in Network Engineering (Cloud Computing) and changed majors.
+Hi, I'm **William Leong**. I study Computer Science with a focus on embedded systems. I'm also the founder and CEO of [Eureka Lab](https://github.com/EurekaLabHQ/Eureka_Lab_Portfolio), where we build tools for developers.
 
-**Research interests.** I am learning machine learning and deep learning, large language models, and AI systems and infrastructure.
+**What I'm working on.** While reading Sebastian Raschka's _Build a Large Language Model (From Scratch)_, I wanted to see how the steps fit together in a working training tool. That led me to Eureka TrainKit. I'm also exploring how hardware choices affect machine learning workloads, from GPU acceleration to decentralized computing.
 
-**How I learn.** Alongside my courses I study on my own. I am working through building large language models from scratch, using educational resources and hands-on implementation. This is self-study, not formal research. In November 2026 I became an **AMD ROCm Certified Associate** after 75 days of study.
+**Writing and community.** I share technical notes on my [blog]({{ '/blog/' | relative_url }}) and [LinkedIn](https://www.linkedin.com/in/william-leong-2b2aa0444/recent-activity/all/). I joined the GitHub Developer Program with KeyShield and signed the MLCommons Individual Contributor License Agreement.
 
-**Projects.** I build practical tools and take part in hackathons:
+**Selected projects**
+{% assign trainkit_project = site.projects | where: "title", "Eureka TrainKit" | first %}
+{% assign accelguard_project = site.projects | where: "title", "AccelGuard" | first %}
 {% assign keyshield_project = site.projects | where: "title", "KeyShield" | first %}
 {% assign tritobol_project = site.projects | where: "title", "Tritobol" | first %}
 {% assign webscout_project = site.projects | where: "title", "WebScout" | first %}
@@ -61,24 +63,34 @@ Hi, I'm **William Leong**, a first-year Computer Science undergraduate (Embedded
   <button class="project-filter" type="button" data-project-filter="systems" aria-pressed="false">Systems</button>
 </div>
 <div class="project-card-grid">
+  <article class="project-card" data-project-category="ai-ml">
+    <h3><a href="{{ trainkit_project.url | relative_url }}">Eureka TrainKit</a></h3>
+    <p>Configure and run training experiments from a terminal or a web dashboard.</p>
+    <span class="project-card-category">AI &amp; ML</span>
+  </article>
+  <article class="project-card" data-project-category="systems">
+    <h3><a href="{{ accelguard_project.url | relative_url }}">AccelGuard</a></h3>
+    <p>Check for hardware and software compatibility issues before running a machine learning workload.</p>
+    <span class="project-card-category">Systems</span>
+  </article>
   <article class="project-card" data-project-category="security">
     <h3><a href="{{ keyshield_project.url | relative_url }}">KeyShield</a></h3>
-    <p>a Git pre-commit hook that blocks API keys from leaking in commits.</p>
+    <p>Scan staged changes for exposed API keys before a Git commit.</p>
     <span class="project-card-category">Security</span>
   </article>
   <article class="project-card" data-project-category="ai-ml">
     <h3><a href="{{ tritobol_project.url | relative_url }}">Tritobol</a></h3>
-    <p>a token optimizer for LLM prompts, a team project for Kiroween 2026 that I led.</p>
+    <p>Trim repeated text from LLM prompts to fit a token budget. I led the team at Kiroween 2026.</p>
     <span class="project-card-category">AI &amp; ML</span>
   </article>
   <article class="project-card" data-project-category="ai-ml">
     <h3><a href="{{ webscout_project.url | relative_url }}">WebScout</a></h3>
-    <p>answers questions from web pages and shows its evidence.</p>
+    <p>Answer questions with passages quoted directly from web pages.</p>
     <span class="project-card-category">AI &amp; ML</span>
   </article>
   <article class="project-card" data-project-category="systems">
     <h3><a href="{{ meridian_project.url | relative_url }}">Meridian</a></h3>
-    <p>exploring decentralized AI infrastructure and machine learning. In development, not yet released.</p>
+    <p>Explore decentralized infrastructure for machine learning. In development.</p>
     <span class="project-card-category">Systems</span>
   </article>
 </div>
@@ -86,7 +98,7 @@ Hi, I'm **William Leong**, a first-year Computer Science undergraduate (Embedded
 
 See my [projects]({{ '/projects/' | relative_url }}) and [CV]({{ '/cv/' | relative_url }}).
 
-**Looking ahead.** I hope to do research and to pursue graduate study in machine learning and AI. I am open to technical discussions, collaboration and learning opportunities, and I write on my [blog]({{ '/blog/' | relative_url }}).
+**Looking ahead.** I hope to pursue graduate study in machine learning. If you're experimenting with training tools or GPU computing, I'd love to hear what you're building.
 </div>
 
 <script defer src="{{ '/assets/js/homepage.js' | relative_url }}"></script>

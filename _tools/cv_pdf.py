@@ -21,7 +21,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://pizzafeastbuddies.github.io/williamleong.github.io/"
+SITE = "https://memostudycode.github.io/williamleong.github.io/"
 e = html.escape
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
@@ -131,7 +131,7 @@ def build_html(cv):
     icons = {"GitHub": "fa-brands fa-github", "LinkedIn": "fa-brands fa-linkedin", "X": "fa-brands fa-x-twitter"}
     contact = [
         f'<span><i class="fa-solid fa-envelope"></i> <a href="mailto:{e(cv["email"])}">{e(cv["email"])}</a></span>',
-        f'<span><i class="fa-solid fa-globe"></i> <a href="{SITE}">pizzafeastbuddies.github.io/williamleong.github.io</a></span>',
+        f'<span><i class="fa-solid fa-globe"></i> <a href="{SITE}">{SITE.removeprefix("https://").rstrip("/")}</a></span>',
     ]
     for n in cv.get("social_networks", []):
         if n["network"] in ("GitHub", "LinkedIn"):

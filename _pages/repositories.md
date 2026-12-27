@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: My GitHub work. My earlier account, memostudycode, is suspended by GitHub, so it and its repositories are unavailable for now. My current work is on pizzafeastbuddies.
+description: Code from Eureka Lab, my personal projects and hackathon teams.
 nav: true
 nav_order: 4
 ---

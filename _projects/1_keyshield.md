@@ -16,4 +16,6 @@ related_publications: false
 
 **Approach and status.** Built with Python, Git hooks and shell scripting for the AMD Developer Hackathon ACT III (October 2026).
 
-**Please note.** I built KeyShield on my GitHub account `memostudycode`. GitHub has suspended that account, so the repository and its history are unavailable for now. I have asked GitHub Support to review it. If the account is restored, I will add the link here.
+**KeyShield 2.0.** If you stage a file and then edit it again, Git commits the staged version. KeyShield now checks that exact version. I also improved handling of non-ASCII filenames and added integration tests for Git workflows.
+
+I joined the GitHub Developer Program with [KeyShield](https://github.com/memostudycode/KeyShield).

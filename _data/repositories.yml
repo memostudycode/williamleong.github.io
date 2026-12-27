@@ -1,10 +1,13 @@
 github_users:
-  - pizzafeastbuddies
   - memostudycode
+  - pizzafeastbuddies
 
 repo_description_lines_max: 2
 
 github_repos:
+  - EurekaLabHQ/Eureka_TrainKit
+  - pizzafeastbuddies/AccelGuard-AI_Hardware_Compatibility_Engine-
+  - memostudycode/KeyShield
   - pizzafeastbuddies/tritobol-token_optimizer-
   - pizzafeastbuddies/WebScout
-  - pizzafeastbuddies/williamleong.github.io
+  - memostudycode/williamleong.github.io
