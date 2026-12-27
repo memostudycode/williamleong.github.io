@@ -4,6 +4,12 @@
  * Dark mode: neon (deep night, cyan and magenta glow)
  ******************************************************************************/
 
+.navbar .compact-experience { display: none; }
+@media (max-width: 959px) {
+  .navbar .compact-experience { display: inline-block; padding: .5rem; color: var(--global-text-color); }
+  .navbar:has(.navbar-toggler-main[aria-expanded="true"]) .compact-experience { visibility: hidden; }
+}
+
 /* Keep the expanded navigation on one line with the experience link. */
 @media (min-width: 576px) and (max-width: 959px) {
   .navbar.navbar-expand-sm {

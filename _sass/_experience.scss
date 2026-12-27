@@ -98,14 +98,20 @@
   p { color: var(--global-text-color); font-weight: 400; margin-bottom: 0; }
 }
 
-.experience-badges, .experience-medals {
+.experience-account, .experience-medals {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
 }
+.experience-account {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--global-divider-color);
+  h4 { font-size: 1rem; }
+}
 .experience-badges {
-  flex-wrap: wrap;
   background: linear-gradient(110deg, var(--wash), var(--global-card-bg-color));
   border-radius: 1rem;
   padding: 1.5rem;
@@ -114,6 +120,9 @@
 .experience-medals {
   text-align: center;
   font-size: .85rem;
+  justify-content: center;
+  align-items: flex-start;
+  a { width: 6rem; }
   img { margin: 0 auto .35rem; max-width: 100%; height: auto; }
 }
 
