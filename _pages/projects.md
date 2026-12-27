@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: My work on model training, hardware compatibility, developer security and open source.
 nav: true
 nav_order: 3
 display_categories: [work, fun]

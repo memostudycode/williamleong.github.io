@@ -9,11 +9,11 @@ cv:
   email: williamleongexclusive@gmail.com
   location: Zhengzhou, Henan, China
   image: ""
-  summary: First-year Computer Science undergraduate (Embedded Systems) at Zhengzhou University of Light Industry. I am learning machine learning and large language models through self-study and hands-on projects, with interests in machine learning and deep learning, LLMs, and AI systems and infrastructure.
+  summary: Founder and CEO of Eureka Lab and first-year Computer Science student specializing in embedded systems at Zhengzhou University of Light Industry. I build developer tools and write about machine learning, large language models and GPU computing.
 
   social_networks:
     - network: GitHub
-      username: pizzafeastbuddies
+      username: memostudycode
     - network: LinkedIn
       username: william-leong-2b2aa0444
     - network: X
@@ -39,7 +39,7 @@ cv:
     Research Interests:
       - bullet: "Machine learning and deep learning"
       - bullet: "Large language models"
-      - bullet: "AI systems and AI infrastructure"
+      - bullet: "Accelerated and decentralized computing for AI systems"
 
     Research Experience:
       - label: Status
@@ -49,18 +49,34 @@ cv:
 
     Independent Study:
       - label: Building large language models from scratch
-        details: Ongoing self-study using educational resources and hands-on implementation. This is independent learning, not formal research.
+        details: Applying lessons from Sebastian Raschka's Build a Large Language Model (From Scratch) to Eureka TrainKit.
 
     Projects:
+      - name: Eureka TrainKit
+        url: https://github.com/EurekaLabHQ/Eureka_TrainKit
+        summary: Experimental framework for configuring, training and evaluating models through a command line or web dashboard.
+        start_date: 2026-12
+        highlights:
+          - Started the project at Eureka Lab to make training workflows easier for individual developers to follow.
+
+      - name: AccelGuard
+        url: https://github.com/pizzafeastbuddies/AccelGuard-AI_Hardware_Compatibility_Engine-
+        summary: Analyzes dependency manifests for potential PyTorch compatibility issues across CUDA, ROCm, Intel XPU and CPU environments.
+        start_date: 2026-12
+        end_date: 2026-12
+        highlights:
+          - Led Team StackBridge in building the prototype during the AGENT STACK 48 hackathon.
+
       - name: KeyShield
+        url: https://github.com/memostudycode/KeyShield
         summary: A Git pre-commit hook that scans staged changes for API keys and other secrets and blocks the commit before the code reaches a remote repository.
         start_date: 2026-10
-        end_date: 2026-10
+        end_date: 2026-12
         highlights:
           - "Problem: developers can leak credentials by accident when they push code."
           - "My part: designed the overall architecture. Built with help from an AI coding agent, which I reviewed and edited by hand."
           - "Built with Python, Git hooks and shell scripting for the AMD Developer Hackathon ACT III."
-          - "Note: I built this on my GitHub account memostudycode. GitHub has suspended that account, so the repository and its history are unavailable for now."
+          - Improved staged file scanning and integration tests in KeyShield 2.0. Joined the GitHub Developer Program with this project.
 
       - name: Tritobol
         url: https://github.com/pizzafeastbuddies/tritobol-token_optimizer-
@@ -92,11 +108,10 @@ cv:
           - "My part, approach and repository link: to be added."
 
       - name: BetterLeaks contribution (open source)
+        url: https://github.com/betterleaks/betterleaks/pull/439
         summary: "Opened a pull request with a small prefilter shim as a temporary workaround for a hard-to-match Terraform pattern (related to issue #427 in the BetterLeaks secret scanner)."
         start_date: 2026-11
         end_date: 2026-11
-        highlights:
-          - "Note: I made this contribution from my GitHub account memostudycode. GitHub has suspended that account, so the pull request is not publicly visible and I cannot confirm its current status."
 
     Team: []
 
